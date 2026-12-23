@@ -1,0 +1,55 @@
+You have reached the end of Module 2. In this module, we focused on prompts: what they are, why they matter, and how to repair them when the first request is too vague, too risky, or too hard to check. You also practiced those ideas in the Prompt Repair Lab. Now, let's bring the main ideas together.
+
+First, better prompts give AI direction.
+
+That direction can include the purpose.
+
+It can include the audience.
+
+It can include the context.
+
+It can include responsible boundaries.
+
+It can include a useful format.
+
+And it can include a way for you to check the result. A better prompt is not just a longer prompt. It is a clearer request that helps AI support the task you actually have.
+
+Second, prompt repair is normal.
+
+You try a request.
+
+You notice what is missing, confusing, risky, or not useful.
+
+Then you improve the prompt by adding the details that matter. This is not a failure. It is part of using AI thoughtfully.
+
+Third, prompts should keep AI in a support role.
+
+AI can help you draft a professional message.
+
+It can help you understand a difficult idea.
+
+It can help you plan research steps.
+
+Or practice for an interview. But it should not replace your judgment, invent your experience, or remove your responsibility for checking the result.
+
+Before you rely on an AI response, pause and check it.
+
+Is the task clear?
+
+Is the context useful?
+
+Are the boundaries responsible?
+
+Can you check the result? These questions help you use AI confidently without treating the output as automatically correct.
+
+The Module 2 habit is simple: ask, guide, check, and own.
+
+Ask for the support you need.
+
+Guide the response with useful details.
+
+Check what AI gives back.
+
+Then own what you do with it. That habit works across tools, classes, jobs, and everyday situations.
+
+In the Prompt Repair Lab, you inspected realistic weak prompts, chose the repairs that applied, and received feedback. Keep the goal in mind: you were not memorizing a perfect formula. You were practicing how to notice what a task needs, give AI better direction, and remain responsible for the result.

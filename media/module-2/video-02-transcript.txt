@@ -1,0 +1,83 @@
+In the last video, we looked at what a better prompt can include. Now we will practice using those ideas. Prompt repair means taking a request that is too vague, too risky, or too hard to check, and making it clearer. The goal is not to write a perfect prompt every time. The goal is to notice what the task needs and give AI enough direction to help you responsibly.
+
+Prompt repair is normal. If the first response is not useful, that does not mean you failed. It often means the request needs more direction. You can revise the prompt, ask a follow-up question, change the format, add boundaries, or ask AI to explain its reasoning. Strong AI use often comes from improving the request after you see what the first response does and does not do.
+
+A useful repair question is: what does AI need to know to help with this task?
+
+Sometimes AI needs the task.
+
+Sometimes it needs the audience.
+
+Sometimes it needs background.
+
+Sometimes it needs boundaries, such as what not to include or what information not to share.
+
+Sometimes it needs a format.
+
+Sometimes it needs a way for you to check the result. You do not need every element every time. You need the elements that matter for the situation.
+
+Here is a weak professional communication prompt: write an email asking to change my schedule. The request has a purpose, but it does not include enough context.
+
+What schedule?
+
+What dates or times?
+
+Who is receiving the email? What tone is appropriate?
+
+What should the reader do next? Without those details, AI may produce something generic or may include details that do not fit the situation.
+
+A repaired version might say: draft a respectful email to my supervisor asking to change my Friday shift because of a class conflict. Keep it under 150 words, do not include private details, and end by asking what next step I should take. This prompt is stronger because it gives AI enough direction to draft something useful, while still protecting privacy and keeping the learner responsible for reviewing the message before sending it.
+
+Study prompts often need audience and success criteria. If you write, explain this topic, AI does not know what topic you mean or how much background you have.
+
+A better prompt might name the concept.
+
+It can set the learner level, so the explanation is not too simple or too advanced.
+
+It can ask for examples that make the idea easier to understand.
+
+And it can ask for a common mistake to avoid. That helps the response match your learning need instead of giving a broad explanation that may be too vague, too advanced, or too long.
+
+This study prompt is not complicated, but it is clearer. It names the concept and names the learner level.
+
+It asks for examples.
+
+It asks for a common mistake.
+
+And it sets a length limit. Those details make the response easier to use and easier to check. You can still ask a follow-up, but the first response is much more likely to be useful.
+
+Some prompt repairs are about safety and accuracy. A weak source-use prompt might say: give me five sources for my paper and format them in APA. The problem is that AI can invent sources, mix up source details, or describe real sources inaccurately. That does not mean AI cannot help. It means the prompt should keep source verification in the workflow.
+
+A safer source-use repair asks AI for support around the research process, not fake certainty.
+
+You might ask for search terms.
+
+You might ask for topic angles and questions to investigate.
+
+Or a checklist of what to verify in a library database. The important move is that you still verify the actual source before you cite it, submit it, or rely on it.
+
+Career preparation is another place where prompt repair matters. A weak prompt might say: tell me what to say in my interview. That can lead to generic answers or answers that do not reflect your real experience.
+
+This weak prompt asks AI to replace your judgment. You do not want AI to decide what your story should be or invent an answer for you.
+
+Instead, use AI to support practice. A better repair asks AI to act as a practice partner. You can ask for interview questions, feedback, and coaching without asking AI to invent your story for you.
+
+This repaired interview prompt gives AI a helpful role.
+
+It asks for one question at a time, which makes the practice manageable.
+
+It asks for feedback on clarity, specificity, and professionalism.
+
+And it includes an honesty constraint: do not invent experience for me. That boundary matters because the goal is to prepare you to communicate your real strengths, not memorize a fake answer.
+
+Repairing a prompt does not mean adding every detail you can think of. Too much information can make a prompt harder to use, especially if it includes private details or unrelated background. The better question is: what information matters for this task? A focused prompt gives AI enough direction without making the request confusing, risky, or impossible to check.
+
+Before you submit a prompt, pause and check it. Is the task clear?
+
+Is the context useful?
+
+Are the boundaries responsible?
+
+Can you check the result? These questions help you avoid common prompt problems, such as asking for a decision you should make yourself, sharing too much private information, or accepting output that cannot be verified.
+
+Next, you will apply this in the Prompt Repair Lab. You will see realistic situations, inspect weak prompts, and choose the repairs that make the prompt clearer, safer, and more useful. Remember, prompt repair is not about memorizing a perfect formula. It is about noticing what the task needs, improving the request, and staying responsible for the result.

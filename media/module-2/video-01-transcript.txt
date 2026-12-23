@@ -1,0 +1,71 @@
+Welcome back to GenAI Literacy. In Module 1, we focused on getting comfortable with generative AI and making responsible use decisions. In this module, we will focus on prompts. A prompt is simply what you ask AI to do, plus the details that shape the response. Better prompts help you get results that are more useful, more relevant, and easier to evaluate.
+
+AI tools can produce responses that sound confident, polished, and complete. But the response depends heavily on the request you give. If your prompt is vague, AI may guess what you mean. It may choose the wrong audience, the wrong tone, the wrong level of detail, or the wrong format. A stronger prompt reduces guessing. It gives the tool enough direction to support your purpose.
+
+It can help to think of prompting as a process, not a one-time command. You ask for something. You review what comes back. Then you revise the request, ask a follow-up question, or change direction. This is normal. Strong AI use often involves more than one prompt because the first response helps you see what needs to be clearer.
+
+Here is a weak prompt: "Help me with my email." The problem is not that the prompt is short. The problem is that AI does not know enough.
+
+What kind of email is this?
+
+Who is it for?
+
+What happened?
+
+What tone is appropriate?
+
+What does the learner want the reader to do? Without that context, AI has to guess.
+
+A useful prompt often includes six kinds of information.
+
+Purpose means what you want AI to help with.
+
+Audience means who the response is for.
+
+Context gives background information.
+
+Constraints name limits, rules, tone, length, privacy, source use, or honesty boundaries.
+
+Format tells AI what the output should look like.
+
+Success criteria explain what would make the response useful.
+
+Purpose and audience are often the first repairs to make.
+
+If you write, "Explain this," AI does not know what level of explanation you need.
+
+A clearer prompt might say, "Explain the difference between correlation and causation for a first-year college student."
+
+That tells AI the task and the audience. The response is more likely to match what you actually need.
+
+Context and constraints help AI stay within the situation.
+
+For example, if you need to email a supervisor about a schedule change, the prompt should include the relevant dates, the reason you can share, the tone you want, and what you are asking for.
+
+It should not include private details that are not needed. Good constraints protect the task and protect you.
+
+Format and success criteria make the output easier to use.
+
+If you ask AI to summarize an article, do you want a paragraph, a bullet list, key claims, unfamiliar terms, or questions for class discussion?
+
+If you are comparing internship offers, do you want a table, a list of tradeoffs, or questions you should answer before deciding?
+
+The format should match the job you need the output to do.
+
+Choose a format that helps you check, revise, and use the result responsibly.
+
+A common mistake is thinking a better prompt always has to be longer. It does not. A prompt can be long and still unclear. A prompt can be short and still useful if it includes the right information. The goal is not to stuff every possible detail into the prompt. The goal is to give the right details for the task.
+
+Prompting is also about responsibility. A stronger prompt should keep human judgment in your hands. Instead of asking, "Which internship should I choose?" you might ask AI to create a comparison table and suggest questions you should answer before deciding. Instead of asking AI to invent perfect interview answers, you might ask it to practice with you and give feedback on your real responses. AI can support the thinking, but you still own the decision.
+
+Here is a simple pattern you can use when a prompt feels weak.
+
+First, name the task.
+
+Second, add the context AI needs.
+
+Third, set the boundaries that matter, such as tone, length, privacy, source use, or honesty.
+
+Fourth, decide how you will check the result. This pattern helps you move from a vague request to a responsible request.
+
+Next, you will practice this in the Prompt Repair Lab. You will inspect weak prompts, decide what is missing, and choose repairs that make the prompt more useful and responsible. Remember, the goal is not to memorize a perfect formula. The goal is to notice what the task needs, give AI clearer direction, and stay responsible for the final result.

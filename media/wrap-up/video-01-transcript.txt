@@ -1,0 +1,69 @@
+You have reached the end of GenAI Literacy. Across this course, the goal has not been to make AI feel magical, or to make AI feel off limits. The goal has been much more practical: learning how to use AI with confidence, care, and judgment.
+
+This course followed a simple path.
+
+First, you got comfortable with generative AI as a useful tool, while recognizing that not every use is appropriate.
+
+Then, you practiced prompting clearly so AI output is easier to understand, use, and review.
+
+Next, you used AI as a thought partner: a way to brainstorm, compare, question, and check your thinking without handing over the decision.
+
+Then, you connected AI use to responsible habits: protecting information, checking output, being transparent when needed, and owning the final result.
+
+Finally, you practiced checking before trusting. When AI gives you information, sources, claims, or advice, trust should come from evidence, not confidence.
+
+Module 1 asked you to separate helpful, risky, and not appropriate uses of AI. That matters because AI is not automatically wrong, and it is not automatically right. The right question is whether the use fits the task, the rules, the risk, and your responsibility.
+
+Module 2 focused on prompts. A stronger prompt gives AI enough direction to be useful. Purpose, audience, context, constraints, format, and success criteria can help. But a better prompt does not remove your responsibility to review the result.
+
+Module 3 treated AI as a thought partner.
+
+You can ask AI to help clarify a goal, situation, audience, or constraint.
+
+You can ask AI to explore options, possibilities, examples, and questions.
+
+You can ask AI to compare tradeoffs, benefits, limits, and risks.
+
+You can ask AI to check what may be missing, assumed, weak, or worth verifying.
+
+But the decision remains yours. AI can support the thinking. You own the action.
+
+Module 4 gave you a responsible-use habit.
+
+Pause before using AI. Ask what kind of help is appropriate for the task.
+
+Protect private, sensitive, confidential, or unnecessary information.
+
+Check AI output before you use it, send it, submit it, or share it.
+
+And own the final work, message, decision, or action. AI can assist, but responsibility stays with you.
+
+Module 5 focused on trust.
+
+Ask for evidence when AI gives you a claim, source, fact, deadline, recommendation, or summary.
+
+Open the source yourself. A link is not proof just because AI provided it.
+
+Match the claim to the source. Check whether the source actually supports what AI said.
+
+Then choose the next move. Keep it, revise it, verify elsewhere, reject it, or ask again with clearer limits.
+
+Taken together, the course gives you a practical AI workflow.
+
+Clarify the task before you ask for help.
+
+Prompt with enough direction to make the output useful.
+
+Review the output instead of copying it automatically.
+
+Verify what matters, especially when the output affects grades, work, people, money, safety, or important decisions.
+
+Then use your judgment. Keep what helps, revise what needs work, and leave behind what is not supported or not appropriate.
+
+AI can help you explain ideas, brainstorm possibilities, organize information, practice conversations, revise writing, summarize material, and prepare for school, work, and everyday tasks. These are useful forms of support when you stay active in the process.
+
+Some things should stay yours: your privacy, your honesty, your judgment, your voice, and your final action. AI can help shape the work, but it should not replace your responsibility for what you use.
+
+If you remember one habit from this course, remember this: ask, review, verify, and own. Ask clearly. Review carefully. Verify what matters. Own the final result.
+
+Using AI well is not about knowing every tool or every feature. It is about building good habits. Use AI with confidence. Use it as a tool, a thought partner, and a support. But keep your judgment in charge. That is the heart of GenAI Literacy.

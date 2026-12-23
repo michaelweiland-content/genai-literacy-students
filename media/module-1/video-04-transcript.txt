@@ -1,0 +1,19 @@
+Imagine you're making a flyer for the school talent show. Your teacher says AI can suggest headlines. You and your team must write the rest. What would you check before posting the flyer?
+
+Remember how a text generator predicts what could come next? It might suggest a great headline and add a start time that sounds perfectly reasonable. Only one of those was part of your request.
+
+Start with the rules. A headline suggestion fits the assignment. Having the tool write the whole flyer would go beyond what your teacher allowed. Be ready to explain which words you wrote yourself.
+
+Protect private details like a performer's phone number. Verify the start time on the school's current event calendar. If the calendar and the announcement disagree, ask the organizer before you print.
+
+A headline idea can be helpful. Trusting a guessed time is risky. Inventing a quote from a performer is inappropriate. Think of one way a wrong time could affect someone coming to the show.
+
+Here's a harder choice. A teammate suggests uploading the sign-up sheet to save time. Pause and decide what you'd say to them.
+
+You could say, let's leave the sign-up sheet out. We can write the public details ourselves. If your teacher asks, explain what the tool suggested, what you checked, and what you changed.
+
+Here's one example. AI suggested three headlines. I chose one, checked the date with the organizer, and wrote the event details myself. Keep your explanation specific to what you actually did.
+
+Try the knowledge check below the video. Then use the tutoring announcement to show how you'd correct an AI answer and protect your classmates' information. You can use a pencil and paper.
+
+In the next module, you'll practice improving prompts. Start by deciding what help you need and which part of the work you want to do yourself.

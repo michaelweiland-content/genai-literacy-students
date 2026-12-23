@@ -1,0 +1,81 @@
+In this module, we focused on trust. AI can sound confident, polished, and specific, but trust has to be earned. The goal is to decide what level of trust is justified before you rely on an AI response.
+
+The big shift in this module is moving from, does this sound right, to, what supports this? A response can sound clear and still be wrong, outdated, unsupported, or too strong for the evidence behind it.
+
+When you use AI for information, advice, summaries, claims, deadlines, or decisions, use a trust habit.
+
+Ask for evidence. If the response makes a claim, ask what source or evidence supports it.
+
+Open the source. A link is only useful if you can actually open it and inspect it yourself.
+
+Compare the claim. Check whether the source actually says what AI says it says.
+
+Then decide the next move. Keep, revise, verify elsewhere, reject, or ask a better follow-up question.
+
+Trust is not all or nothing. AI output may be useful at different trust levels.
+
+It might be an idea, useful for brainstorming but not something to rely on as fact.
+
+It might be a lead, something worth investigating.
+
+It might be a supported claim, if the evidence actually backs it up.
+
+And sometimes, after enough checking, it may be decision-ready for the situation. The amount of checking depends on how you plan to use it.
+
+One practical way to build trust is to look for a source trail.
+
+Ask what links AI provided.
+
+Then open the links yourself. If you cannot open the source, treat the response with lower trust.
+
+Finally, check whether the sources actually support the claim. If there is no usable source trail, treat the response as a starting point, not a verified fact.
+
+Remember, a link is not proof. A source can be real and still not support the AI response. It might be related, outdated, incomplete, or weaker than the claim AI made. The source has to support the claim you plan to use.
+
+As you review AI output, watch for trust traps.
+
+Watch for specific details with no source.
+
+Watch for citations or links that only look real until you open them.
+
+Watch for outdated information, especially dates, requirements, policies, tools, prices, and deadlines.
+
+Watch for wording that is stronger than the source. Required is stronger than preferred. Proves is stronger than suggests.
+
+And watch for advice without enough context. AI may not know the full situation unless you provide it.
+
+The amount of checking should match the risk. Use more checking when AI output affects:
+
+Grades. Use stronger checking when AI output could affect your grade or academic work.
+
+Jobs or professional communication.
+
+Money, health, or safety.
+
+And other people. Higher-risk use needs stronger evidence.
+
+Low trust is not failure. Low trust is information. It tells you that the response needs more evidence, more careful wording, a narrower use, or a different source before you rely on it.
+
+After checking, choose the right next move.
+
+Keep what is supported and low risk.
+
+Revise what is partly supported, too broad, or too strongly worded.
+
+Verify elsewhere when the information is important, risky, or not supported well enough.
+
+Reject what is false, unsupported, misleading, unsafe, or not true for you.
+
+Or ask again with a better follow-up prompt so AI can help you sort, compare, narrow, or question the response.
+
+AI can help you check. It can help you ask for sources, compare wording, identify missing information, revise claims, or generate questions. But you decide what to trust, what to use, and what needs more verification.
+
+As you keep using AI, remember the Module 5 habit.
+
+Ask for evidence. Trust should come from support, not confidence.
+
+Open the source. A link or citation only helps if you check it yourself.
+
+Match the claim. Make sure the source actually supports what AI said.
+
+Choose the next move. Keep, revise, verify elsewhere, reject, or ask again. Use AI as a helpful tool, but keep your judgment in charge.

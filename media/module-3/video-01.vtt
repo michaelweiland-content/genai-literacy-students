@@ -1,0 +1,498 @@
+WEBVTT
+
+00:00:00.231 --> 00:00:03.187
+Welcome to Module 3 of GenAI Literacy.
+
+00:00:03.391 --> 00:00:06.599
+In Module 1, we focused on responsible AI
+use.
+
+00:00:06.802 --> 00:00:09.529
+In Module 2, we practiced making prompts
+clearer.
+
+00:00:09.732 --> 00:00:12.145
+Now we will look at one of the most useful
+ways
+
+00:00:12.145 --> 00:00:14.508
+to work with AI: using it as a thought
+partner.
+
+00:00:14.712 --> 00:00:17.004
+That means AI can help you clarify ideas,
+
+00:00:17.004 --> 00:00:19.867
+explore options, compare tradeoffs, and
+check your thinking.
+
+00:00:20.070 --> 00:00:22.614
+But it does not make the final decision
+for you.
+
+00:00:22.817 --> 00:00:25.480
+You remain responsible for what you
+choose, what you
+
+00:00:25.480 --> 00:00:27.278
+submit, what you send, and what you act
+on.
+
+00:00:28.027 --> 00:00:30.202
+A thought partner helps you think.
+
+00:00:30.406 --> 00:00:32.373
+It does not replace your thinking.
+
+00:00:32.576 --> 00:00:34.685
+When you use AI this way, you are not
+
+00:00:34.685 --> 00:00:36.433
+asking it to simply give you the answer.
+
+00:00:36.637 --> 00:00:39.064
+You are asking it to help you get clearer.
+
+00:00:39.268 --> 00:00:41.345
+You might ask AI to organize messy ideas,
+
+00:00:41.345 --> 00:00:44.580
+suggest questions you have not considered,
+compare possible
+
+00:00:44.580 --> 00:00:46.924
+paths, or point out assumptions in your
+plan.
+
+00:00:47.127 --> 00:00:49.624
+The value is not that AI decides for you.
+
+00:00:49.828 --> 00:00:52.962
+The value is that it can help you see your
+own thinking more clearly.
+
+00:00:53.711 --> 00:00:56.646
+There is a big difference between asking
+AI, "What should
+
+00:00:56.646 --> 00:00:58.993
+I do?" and asking AI, "Help me think
+through my
+
+00:00:58.993 --> 00:01:01.877
+options." The first request can push the
+tool into making
+
+00:01:01.877 --> 00:01:04.702
+a decision before you have clarified your
+own priorities.
+
+00:01:04.906 --> 00:01:07.682
+The second request keeps the tool in a
+support role.
+
+00:01:07.885 --> 00:01:11.563
+It asks AI to help you explore the
+decision, not own the decision.
+
+00:01:12.311 --> 00:01:15.409
+A useful thought-partner workflow can
+follow five moves.
+
+00:01:16.154 --> 00:01:18.106
+First, clarify the goal.
+
+00:01:18.851 --> 00:01:21.126
+Then explore possible options.
+
+00:01:21.871 --> 00:01:23.680
+Next, compare tradeoffs.
+
+00:01:24.425 --> 00:01:27.463
+After that, check for gaps, assumptions,
+or risks.
+
+00:01:28.210 --> 00:01:30.681
+Finally, decide the human next step.
+
+00:01:30.885 --> 00:01:33.760
+The order can change, but the pattern
+matters: AI supports
+
+00:01:33.760 --> 00:01:36.544
+the thinking process, and the learner owns
+the action.
+
+00:01:37.293 --> 00:01:39.283
+The first move is clarify.
+
+00:01:39.487 --> 00:01:42.496
+Sometimes you do not need AI to solve the
+task yet.
+
+00:01:42.699 --> 00:01:44.542
+You need help naming the task.
+
+00:01:44.745 --> 00:01:47.958
+For example, if you are starting a
+project, you might ask AI
+
+00:01:47.958 --> 00:01:50.174
+to help you turn a vague goal into a
+clearer goal.
+
+00:01:50.377 --> 00:01:53.313
+You can say, "Ask me five questions that
+would help me narrow
+
+00:01:53.313 --> 00:01:56.748
+this topic." That kind of prompt helps you
+discover what you already
+
+00:01:56.748 --> 00:01:59.471
+know, what you still need, and what
+direction might make sense.
+
+00:02:00.220 --> 00:02:03.359
+A clarifying prompt might say: ask me five
+questions that
+
+00:02:03.359 --> 00:02:05.741
+would help me narrow this idea before I
+start.
+
+00:02:05.944 --> 00:02:08.280
+Then summarize the goal in one sentence.
+
+00:02:08.484 --> 00:02:10.192
+Notice what this does.
+
+00:02:10.395 --> 00:02:12.844
+AI is not writing the project for you.
+
+00:02:13.048 --> 00:02:15.096
+It is helping you pause, think, and state
+
+00:02:15.096 --> 00:02:17.298
+the goal more clearly before you move
+forward.
+
+00:02:18.048 --> 00:02:20.060
+The second move is explore.
+
+00:02:20.264 --> 00:02:21.767
+AI can be useful when you are
+
+00:02:21.767 --> 00:02:24.399
+stuck because it can generate
+possibilities quickly.
+
+00:02:24.602 --> 00:02:27.718
+You might ask for different topic angles,
+different ways to approach
+
+00:02:27.718 --> 00:02:31.444
+a problem, different communication
+strategies, or different steps in a plan.
+
+00:02:31.648 --> 00:02:34.848
+The important boundary is that options are
+not decisions.
+
+00:02:35.051 --> 00:02:37.081
+They are material for you to review.
+
+00:02:37.830 --> 00:02:41.418
+An exploring prompt might say: give me
+five possible approaches.
+
+00:02:41.621 --> 00:02:45.013
+For each one, include when it might work
+well and when it might not.
+
+00:02:45.216 --> 00:02:47.223
+That last sentence matters.
+
+00:02:47.427 --> 00:02:50.315
+It keeps the response from becoming just a
+list.
+
+00:02:50.518 --> 00:02:52.291
+It asks AI to start showing the
+
+00:02:52.291 --> 00:02:54.680
+conditions and tradeoffs behind each
+option.
+
+00:02:55.430 --> 00:02:57.323
+The third move is compare.
+
+00:02:57.527 --> 00:03:00.224
+Once you have options, you need a way to
+think about them.
+
+00:03:00.428 --> 00:03:03.127
+AI can help organize a comparison by
+factors such as
+
+00:03:03.127 --> 00:03:06.398
+time, effort, risk, usefulness, or fit
+with your goals.
+
+00:03:06.601 --> 00:03:10.334
+This does not mean the option with the
+most positives automatically wins.
+
+00:03:10.538 --> 00:03:13.420
+It means you now have a clearer structure
+for your own judgment.
+
+00:03:14.169 --> 00:03:17.084
+A comparison prompt might say: compare
+these options by
+
+00:03:17.084 --> 00:03:19.513
+time, effort, risk, and fit with my goal.
+
+00:03:19.716 --> 00:03:21.512
+Do not choose for me.
+
+00:03:21.715 --> 00:03:24.128
+That last sentence is a useful boundary.
+
+00:03:24.331 --> 00:03:26.318
+It tells AI to support the decision
+
+00:03:26.318 --> 00:03:28.516
+process without taking over the decision.
+
+00:03:29.266 --> 00:03:30.923
+The fourth move is check.
+
+00:03:31.127 --> 00:03:34.155
+AI can help you look for gaps in a plan or
+idea.
+
+00:03:34.358 --> 00:03:37.843
+You might ask what information is missing,
+what assumptions you are making,
+
+00:03:37.843 --> 00:03:40.641
+what could go wrong, or what you should
+verify before acting.
+
+00:03:40.844 --> 00:03:43.305
+This is especially useful because people
+often
+
+00:03:43.305 --> 00:03:44.949
+get attached to their first idea.
+
+00:03:45.152 --> 00:03:47.928
+A thought partner can help you slow down
+and look again.
+
+00:03:48.676 --> 00:03:50.873
+This kind of prompt can be simple.
+
+00:03:51.618 --> 00:03:53.964
+You might ask: what assumptions am I
+making?
+
+00:03:54.710 --> 00:03:57.558
+What information should I verify before I
+decide?
+
+00:03:58.304 --> 00:04:00.442
+What is one risk I may be overlooking?
+
+00:04:00.645 --> 00:04:03.442
+These questions help keep AI in a useful
+role.
+
+00:04:03.646 --> 00:04:05.716
+It is not declaring the answer.
+
+00:04:05.919 --> 00:04:08.297
+It is helping you inspect your thinking.
+
+00:04:09.045 --> 00:04:11.887
+The fifth move is decide the human next
+step.
+
+00:04:12.091 --> 00:04:14.819
+AI can suggest possible next steps.
+
+00:04:15.022 --> 00:04:17.205
+It can help you prepare questions,
+organize
+
+00:04:17.205 --> 00:04:19.088
+a plan, or identify what to check.
+
+00:04:19.291 --> 00:04:21.163
+But you choose what to do.
+
+00:04:21.367 --> 00:04:23.633
+That is true for school, work,
+communication,
+
+00:04:23.633 --> 00:04:26.109
+career decisions, and everyday problem
+solving.
+
+00:04:26.313 --> 00:04:29.528
+AI can support your thinking, but you
+still own the decision.
+
+00:04:30.277 --> 00:04:32.543
+Let us look at a realistic example.
+
+00:04:32.746 --> 00:04:34.735
+A learner has two internship options and
+
+00:04:34.735 --> 00:04:36.585
+is not sure which one fits better.
+
+00:04:36.789 --> 00:04:39.397
+A weak prompt would be, "Which internship
+should I
+
+00:04:39.397 --> 00:04:41.546
+choose?" That asks AI to decide too early.
+
+00:04:41.749 --> 00:04:45.429
+A stronger approach uses AI to help the
+learner think through the choice.
+
+00:04:46.178 --> 00:04:49.623
+A better prompt might say: help me compare
+two internship options.
+
+00:04:49.827 --> 00:04:51.662
+Ask me questions first.
+
+00:04:51.866 --> 00:04:53.968
+Then help me compare learning, schedule,
+
+00:04:53.968 --> 00:04:55.781
+pay, commute, support, and career fit.
+
+00:04:55.985 --> 00:04:57.781
+Do not choose for me.
+
+00:04:57.984 --> 00:05:00.600
+This prompt turns AI into a thinking
+support.
+
+00:05:00.803 --> 00:05:03.727
+It asks for clarification, comparison, and
+structure while
+
+00:05:03.727 --> 00:05:05.809
+keeping the final choice with the learner.
+
+00:05:06.558 --> 00:05:09.230
+Even when AI is helpful, the learner still
+owns the
+
+00:05:09.230 --> 00:05:12.305
+priorities, the accuracy, the ethics, and
+the final action.
+
+00:05:13.052 --> 00:05:15.704
+Your priorities matter because AI does not
+know what
+
+00:05:15.704 --> 00:05:17.820
+is most important to you unless you say
+it.
+
+00:05:18.567 --> 00:05:21.678
+Accuracy matters because AI can be
+incomplete or wrong.
+
+00:05:22.425 --> 00:05:25.158
+Ethics matter because the responsible
+choice depends
+
+00:05:25.158 --> 00:05:27.718
+on the situation, rules, privacy, and
+honesty.
+
+00:05:28.465 --> 00:05:30.559
+And final action matters because you are
+
+00:05:30.559 --> 00:05:32.249
+the person who lives with the outcome.
+
+00:05:32.996 --> 00:05:35.318
+So, think of AI as a question generator,
+an
+
+00:05:35.318 --> 00:05:38.590
+idea organizer, a comparison helper, or a
+gap checker.
+
+00:05:38.794 --> 00:05:40.709
+Those are powerful uses.
+
+00:05:40.912 --> 00:05:43.794
+But AI is not the authority over your
+decision.
+
+00:05:43.997 --> 00:05:46.569
+It may not know your values, your class
+rules, your
+
+00:05:46.569 --> 00:05:49.980
+workplace expectations, your privacy
+needs, or the full context.
+
+00:05:50.184 --> 00:05:53.003
+Use the support, but keep your judgment
+active.
+
+00:05:53.751 --> 00:05:56.194
+A simple habit is Ask, Check, Own.
+
+00:05:56.397 --> 00:05:58.312
+Ask: what can AI help me see?
+
+00:05:59.059 --> 00:06:01.070
+Check: what do I need to verify?
+
+00:06:01.816 --> 00:06:04.287
+Own: what decision or action is still
+mine?
+
+00:06:04.491 --> 00:06:08.458
+This habit keeps AI useful without letting
+it become the decision-maker.
+
+00:06:09.207 --> 00:06:11.526
+AI can be useful when you are stuck,
+uncertain,
+
+00:06:11.526 --> 00:06:13.603
+or trying to think through a messy
+problem.
+
+00:06:13.807 --> 00:06:15.494
+It can help you ask better questions,
+
+00:06:15.494 --> 00:06:18.350
+generate options, compare tradeoffs, and
+notice gaps.
+
+00:06:18.553 --> 00:06:21.649
+But the most responsible use keeps your
+judgment in the loop.
+
+00:06:21.852 --> 00:06:23.698
+Use AI to think more clearly, then
+
+00:06:23.698 --> 00:06:25.965
+decide what makes sense for your
+situation.
+

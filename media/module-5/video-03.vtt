@@ -1,0 +1,402 @@
+WEBVTT
+
+00:00:00.231 --> 00:00:02.451
+Checking AI output is only useful if it
+
+00:00:02.451 --> 00:00:04.283
+helps you decide what to do next.
+
+00:00:04.486 --> 00:00:06.710
+In this video, we will focus on what to
+
+00:00:06.710 --> 00:00:08.945
+do when trust is low, partial, or
+uncertain.
+
+00:00:09.694 --> 00:00:12.264
+After checking an AI response, you may
+find
+
+00:00:12.264 --> 00:00:13.540
+that it is not ready to use.
+
+00:00:13.743 --> 00:00:16.353
+That does not mean the whole response is
+useless.
+
+00:00:16.556 --> 00:00:19.250
+It means you need to choose the right next
+move.
+
+00:00:19.998 --> 00:00:23.575
+After checking, you may discover that your
+trust in the response is low.
+
+00:00:23.778 --> 00:00:25.275
+That is still useful.
+
+00:00:26.023 --> 00:00:28.187
+Low trust is not failure.
+
+00:00:28.390 --> 00:00:31.021
+It does not mean the whole response was
+pointless.
+
+00:00:31.769 --> 00:00:33.618
+Low trust is information.
+
+00:00:33.821 --> 00:00:36.753
+It tells you that the response needs more
+work, more evidence, a
+
+00:00:36.753 --> 00:00:39.521
+narrower use, or a different source before
+you rely on it.
+
+00:00:40.269 --> 00:00:42.747
+When trust is low, choose a next move.
+
+00:00:43.493 --> 00:00:45.365
+Sometimes you keep part of the response
+
+00:00:45.365 --> 00:00:47.494
+because that part is supported and useful.
+
+00:00:48.241 --> 00:00:51.447
+Sometimes you revise the response because
+the idea is useful, but
+
+00:00:51.447 --> 00:00:54.686
+the wording is too strong, too vague, or
+not quite accurate.
+
+00:00:55.434 --> 00:00:58.464
+Sometimes you verify elsewhere because one
+source is not enough,
+
+00:00:58.464 --> 00:01:01.298
+the source is weak, or the situation has
+higher risk.
+
+00:01:02.046 --> 00:01:05.188
+Sometimes you reject the response because
+it is unsupported,
+
+00:01:05.188 --> 00:01:07.715
+misleading, unsafe, or not allowed for the
+task.
+
+00:01:08.463 --> 00:01:11.698
+And sometimes you ask again with a better
+follow-up prompt so
+
+00:01:11.698 --> 00:01:14.454
+AI can help you narrow, clarify, or
+compare the information.
+
+00:01:15.201 --> 00:01:17.528
+The right move depends on several things.
+
+00:01:18.274 --> 00:01:20.606
+The right move depends on the trust level.
+
+00:01:20.809 --> 00:01:23.945
+How much evidence do you have, and how
+confident should you be?
+
+00:01:24.692 --> 00:01:26.722
+It also depends on the risk level.
+
+00:01:26.925 --> 00:01:29.180
+What could happen if the information is
+wrong?
+
+00:01:29.927 --> 00:01:32.345
+And it depends on how you plan to use it.
+
+00:01:32.548 --> 00:01:35.833
+Brainstorming, studying, sending,
+submitting, citing, and
+
+00:01:35.833 --> 00:01:37.478
+making decisions do not all require
+
+00:01:37.478 --> 00:01:38.762
+the same level of trust.
+
+00:01:39.511 --> 00:01:40.850
+Here is an example.
+
+00:01:41.054 --> 00:01:44.579
+You ask AI what to include in a resume
+summary for a job.
+
+00:01:44.782 --> 00:01:46.974
+AI gives a polished answer.
+
+00:01:47.177 --> 00:01:49.933
+It sounds confident and professional, but
+that does
+
+00:01:49.933 --> 00:01:51.393
+not mean it is ready to copy.
+
+00:01:52.140 --> 00:01:54.738
+After checking, you notice several things.
+
+00:01:55.484 --> 00:01:57.950
+Some advice fits the job posting.
+
+00:01:58.153 --> 00:02:00.256
+For example, AI noticed that the
+
+00:02:00.256 --> 00:02:03.047
+role values communication and project
+coordination.
+
+00:02:03.796 --> 00:02:06.028
+Some advice is too generic.
+
+00:02:06.231 --> 00:02:07.973
+It could apply to almost any job
+
+00:02:07.973 --> 00:02:10.114
+and does not show your actual experience.
+
+00:02:10.863 --> 00:02:12.903
+And one claim is not true for you.
+
+00:02:13.106 --> 00:02:15.961
+Maybe AI suggests calling yourself
+experienced with
+
+00:02:15.961 --> 00:02:17.790
+a tool you have only used once.
+
+00:02:18.539 --> 00:02:21.079
+This is not a simple yes-or-no decision.
+
+00:02:21.282 --> 00:02:23.262
+You can keep what fits, revise what is
+
+00:02:23.262 --> 00:02:25.302
+too broad, and reject what is not true.
+
+00:02:25.506 --> 00:02:27.954
+The goal is not to make AI sound good.
+
+00:02:28.157 --> 00:02:31.093
+The goal is to make the final work
+accurate and yours.
+
+00:02:31.842 --> 00:02:36.125
+You might keep ideas like communication
+and project coordination if they are
+
+00:02:36.125 --> 00:02:39.667
+actually supported by the job posting and
+by your own experience.
+
+00:02:40.415 --> 00:02:43.236
+You might revise a broad claim like, I am
+a strong leader,
+
+00:02:43.236 --> 00:02:47.202
+into something more specific and honest: I
+have helped coordinate group projects.
+
+00:02:47.405 --> 00:02:49.884
+That is more concrete and easier to
+support.
+
+00:02:50.633 --> 00:02:52.799
+You should reject a claim like, I have
+advanced
+
+00:02:52.799 --> 00:02:55.349
+experience with this software, if that is
+not true.
+
+00:02:55.552 --> 00:02:57.594
+AI can help you phrase experience, but
+
+00:02:57.594 --> 00:02:59.688
+it should not invent experience for you.
+
+00:03:00.436 --> 00:03:03.535
+Verify elsewhere when the response affects
+several things.
+
+00:03:04.281 --> 00:03:07.141
+Some situations need more than a quick
+check.
+
+00:03:07.344 --> 00:03:09.983
+Verify elsewhere when the response affects
+money.
+
+00:03:10.730 --> 00:03:14.036
+Verify elsewhere when the response affects
+health or safety.
+
+00:03:14.782 --> 00:03:17.553
+Verify elsewhere when the response affects
+deadlines,
+
+00:03:17.553 --> 00:03:19.707
+because dates and requirements can change.
+
+00:03:20.455 --> 00:03:24.018
+Verify elsewhere when the response affects
+requirements, especially for
+
+00:03:24.018 --> 00:03:27.595
+school, work, financial aid, applications,
+or official processes.
+
+00:03:28.343 --> 00:03:31.400
+And verify elsewhere when other people may
+be affected
+
+00:03:31.400 --> 00:03:33.346
+by what you use, send, share, or decide.
+
+00:03:33.549 --> 00:03:36.231
+In higher-risk situations, one AI response
+should
+
+00:03:36.231 --> 00:03:38.134
+not be the final source of truth.
+
+00:03:38.883 --> 00:03:42.532
+You can also ask AI to help you identify
+what still needs checking.
+
+00:03:42.735 --> 00:03:44.700
+For example, ask: What parts of this
+
+00:03:44.700 --> 00:03:46.544
+answer should I verify before using it?
+
+00:03:46.748 --> 00:03:48.621
+This keeps AI in a support role while
+
+00:03:48.621 --> 00:03:51.113
+you stay responsible for the final
+decision.
+
+00:03:51.862 --> 00:03:54.214
+Here is a useful follow-up prompt.
+
+00:03:54.417 --> 00:03:56.660
+Separate this into: safe to use, revise
+
+00:03:56.660 --> 00:03:58.682
+first, verify elsewhere, and do not use.
+
+00:03:58.886 --> 00:04:00.104
+Explain why.
+
+00:04:00.308 --> 00:04:02.988
+This helps you turn a response into a
+decision instead
+
+00:04:02.988 --> 00:04:05.042
+of treating it as all good or all bad.
+
+00:04:05.790 --> 00:04:07.861
+Use this decision table.
+
+00:04:08.606 --> 00:04:10.813
+If the information is supported and low
+risk,
+
+00:04:10.813 --> 00:04:12.109
+you may be able to keep it.
+
+00:04:12.855 --> 00:04:16.574
+If it is partly supported, revise it so
+the wording matches the evidence.
+
+00:04:17.321 --> 00:04:21.139
+If it is important or risky, verify
+elsewhere before you rely on it.
+
+00:04:21.886 --> 00:04:24.537
+If it is unsupported or false, reject it.
+
+00:04:24.740 --> 00:04:27.889
+Do not use weak information just because
+it sounds polished.
+
+00:04:28.636 --> 00:04:30.732
+AI can help you in several ways.
+
+00:04:31.477 --> 00:04:34.059
+AI can still be useful when trust is low.
+
+00:04:34.262 --> 00:04:36.539
+It can help you sort the response.
+
+00:04:37.286 --> 00:04:39.585
+It can help you revise cautious wording.
+
+00:04:40.331 --> 00:04:42.752
+It can help you compare options or
+versions.
+
+00:04:43.499 --> 00:04:46.312
+And it can help you generate questions to
+check.
+
+00:04:46.515 --> 00:04:49.122
+But you decide what is reliable enough to
+use.
+
+00:04:49.869 --> 00:04:52.190
+When trust is low, use this habit.
+
+00:04:52.936 --> 00:04:54.552
+First, name the issue.
+
+00:04:54.755 --> 00:04:58.536
+Is it unsupported, outdated, too broad,
+too strong, or not true for you?
+
+00:04:59.284 --> 00:05:01.036
+Second, match the risk.
+
+00:05:01.239 --> 00:05:03.889
+Ask how much it matters if the response is
+wrong.
+
+00:05:04.637 --> 00:05:07.163
+Third, choose the next move: keep, revise,
+
+00:05:07.163 --> 00:05:09.110
+verify elsewhere, reject, or ask again.
+
+00:05:09.858 --> 00:05:11.976
+Finally, own the final use.
+
+00:05:12.179 --> 00:05:14.059
+If you rely on it, submit it, send it,
+
+00:05:14.059 --> 00:05:16.487
+or share it, you are responsible for that
+choice.
+
+00:05:17.236 --> 00:05:19.660
+Do not just check AI output and move on.
+
+00:05:19.864 --> 00:05:22.482
+Use the check to decide what to do next.
+
+00:05:22.685 --> 00:05:25.292
+Keep what is supported, revise what is
+partial, verify
+
+00:05:25.292 --> 00:05:27.937
+what matters, and reject what should not
+be used.
+

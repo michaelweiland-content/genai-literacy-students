@@ -1,0 +1,89 @@
+In the first video, we looked at AI as a thought partner. One of the most useful thought-partner moves is checking your thinking. This does not mean asking AI to decide whether you are right. It means asking AI to help you slow down, inspect your plan, and notice what you may need to check before you act.
+
+Checking your thinking is not the same as doubting yourself. It is a normal part of good decision-making. Before you send a message, choose a topic, accept an opportunity, make a plan, or submit work, it helps to ask what might be missing. AI can support that step because it can generate questions quickly. You still decide which questions matter.
+
+AI can help you check for four common things.
+
+First, missing information.
+
+Second, assumptions.
+
+Third, risks.
+
+Fourth, verification needs. These are not the only things you can check, but they are a useful starting point for school, work, and everyday decisions.
+
+The first check is missing information. You might have a plan that sounds reasonable, but still be missing something important. For example, if you are comparing two internship options, you may need to know the schedule, required skills, supervisor support, commute, pay, or deadline. AI can help generate a list of information to gather before you decide.
+
+A useful prompt might say: I am considering this plan. What information should I gather before I decide? Group the questions by school, work, personal, and practical concerns. Notice the boundary: before I decide. You are not asking AI to choose for you. You are asking it to help you see what information you still need.
+
+The second check is assumptions. An assumption is something you are treating as true, even if you have not checked it yet. You might assume you understand the assignment, that a source is reliable, that an email will sound polite, or that an employer values the same things you do. AI can help name possible assumptions so you can decide which ones need a closer look.
+
+Here is a simple example. A learner says, I will use this article as my main source.
+
+AI could help identify an assumption that the article is reliable.
+
+It might also help identify an assumption that the article is current.
+
+Another assumption is that the article is relevant to the task.
+
+And another is that the article is allowed for the assignment. The learner still has to check those things. AI is helping create the checklist, not replacing the check.
+
+The third check is risk. Risk does not mean something is automatically bad. It means there is something to protect. You might need to protect privacy, accuracy, relationships, time, money, or trust. AI can help you think through what could go wrong, but you should use your own judgment about which risks are realistic and which ones matter most.
+
+A risk check prompt might say: what are three risks I should consider before using this plan? For each risk, suggest one way to reduce it. This can be useful before sending a professional message, sharing information, choosing a strategy, or relying on a summary. The goal is not to become afraid of every possible problem. The goal is to notice the ones that deserve attention.
+
+The fourth check is verification. Some AI outputs are easy to use after review. Others need outside checking. Dates, deadlines, policies, citations, medical information, legal information, financial information, course rules, and workplace expectations should be verified with reliable sources.
+
+AI can suggest what to verify, but it is not the source of truth.
+
+A useful habit is to separate suggestion from verification. AI can suggest what to look at.
+
+You verify what matters.
+
+Then you decide what to do. This keeps AI in a support role and keeps responsibility with the person using the information.
+
+Let us apply this to a professional message. Suppose you have a message about changing your schedule and you are almost ready to send it. In Module 2, the focus was making the request clearer. Here, the focus is different: use AI to check your thinking before you act. Is anything missing? Is the tone appropriate? Are there details you should not include? Is there a clearer next step?
+
+For this message, AI can help check several things.
+
+Is the context clear enough for the supervisor to understand the request?
+
+Does the tone sound professional?
+
+Are there private details that should be removed?
+
+Is the next step clear, such as asking for a meeting, confirmation, or approval? These are practical checks before the learner sends the message.
+
+Checking your thinking is also useful for career decisions. If you are choosing between two opportunities, AI can help you inspect the decision without making it for you. You might ask what tradeoffs to compare, what information to gather, what assumptions you may be making, and what questions to ask before you commit.
+
+A decision check prompt might say: help me check my thinking about these two options. Do not choose for me. Ask what information is missing, what assumptions I may be making, and what I should verify. That prompt keeps AI in the role of thought partner. It helps the learner inspect the decision without handing over the decision.
+
+One reason checking matters is that AI can sound confident even when it is incomplete or wrong. A response may be well-written and still miss context, invent details, or overlook a rule. Good writing is not the same as accuracy. That is why checking is a human step.
+
+These follow-up questions are useful across many situations.
+
+What might be missing?
+
+What assumptions are in this?
+
+What should I verify?
+
+What is one risk? You can use these questions after AI gives you a draft, a plan, a summary, a list of options, or feedback on your idea.
+
+The human role should stay clear. AI helps inspect.
+
+You choose what matters.
+
+You decide what to do. This is especially important when the situation involves your values, your relationships, your course expectations, your workplace, or your future plans. AI can support the thinking, but it does not live with the outcome.
+
+Before acting, ask four questions.
+
+What is missing?
+
+What am I assuming?
+
+What should I verify?
+
+What decision is still mine? This simple habit can help you use AI more confidently and more responsibly. It makes AI useful without letting it take over your judgment.
+
+AI can be a useful thought partner when it helps you slow down and inspect your thinking. Ask it to find missing information, name assumptions, notice risks, and suggest what should be verified. Then bring your own judgment back in. Use the check, but own the decision.

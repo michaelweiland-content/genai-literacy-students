@@ -1,0 +1,95 @@
+Checking AI output is only useful if it helps you decide what to do next. In this video, we will focus on what to do when trust is low, partial, or uncertain.
+
+After checking an AI response, you may find that it is not ready to use. That does not mean the whole response is useless. It means you need to choose the right next move.
+
+After checking, you may discover that your trust in the response is low. That is still useful.
+
+Low trust is not failure. It does not mean the whole response was pointless.
+
+Low trust is information. It tells you that the response needs more work, more evidence, a narrower use, or a different source before you rely on it.
+
+When trust is low, choose a next move.
+
+Sometimes you keep part of the response because that part is supported and useful.
+
+Sometimes you revise the response because the idea is useful, but the wording is too strong, too vague, or not quite accurate.
+
+Sometimes you verify elsewhere because one source is not enough, the source is weak, or the situation has higher risk.
+
+Sometimes you reject the response because it is unsupported, misleading, unsafe, or not allowed for the task.
+
+And sometimes you ask again with a better follow-up prompt so AI can help you narrow, clarify, or compare the information.
+
+The right move depends on several things.
+
+The right move depends on the trust level. How much evidence do you have, and how confident should you be?
+
+It also depends on the risk level. What could happen if the information is wrong?
+
+And it depends on how you plan to use it. Brainstorming, studying, sending, submitting, citing, and making decisions do not all require the same level of trust.
+
+Here is an example. You ask AI what to include in a resume summary for a job. AI gives a polished answer. It sounds confident and professional, but that does not mean it is ready to copy.
+
+After checking, you notice several things.
+
+Some advice fits the job posting. For example, AI noticed that the role values communication and project coordination.
+
+Some advice is too generic. It could apply to almost any job and does not show your actual experience.
+
+And one claim is not true for you. Maybe AI suggests calling yourself experienced with a tool you have only used once.
+
+This is not a simple yes-or-no decision. You can keep what fits, revise what is too broad, and reject what is not true. The goal is not to make AI sound good. The goal is to make the final work accurate and yours.
+
+You might keep ideas like communication and project coordination if they are actually supported by the job posting and by your own experience.
+
+You might revise a broad claim like, I am a strong leader, into something more specific and honest: I have helped coordinate group projects. That is more concrete and easier to support.
+
+You should reject a claim like, I have advanced experience with this software, if that is not true. AI can help you phrase experience, but it should not invent experience for you.
+
+Verify elsewhere when the response affects several things.
+
+Some situations need more than a quick check. Verify elsewhere when the response affects money.
+
+Verify elsewhere when the response affects health or safety.
+
+Verify elsewhere when the response affects deadlines, because dates and requirements can change.
+
+Verify elsewhere when the response affects requirements, especially for school, work, financial aid, applications, or official processes.
+
+And verify elsewhere when other people may be affected by what you use, send, share, or decide. In higher-risk situations, one AI response should not be the final source of truth.
+
+You can also ask AI to help you identify what still needs checking. For example, ask: What parts of this answer should I verify before using it? This keeps AI in a support role while you stay responsible for the final decision.
+
+Here is a useful follow-up prompt. Separate this into: safe to use, revise first, verify elsewhere, and do not use. Explain why. This helps you turn a response into a decision instead of treating it as all good or all bad.
+
+Use this decision table.
+
+If the information is supported and low risk, you may be able to keep it.
+
+If it is partly supported, revise it so the wording matches the evidence.
+
+If it is important or risky, verify elsewhere before you rely on it.
+
+If it is unsupported or false, reject it. Do not use weak information just because it sounds polished.
+
+AI can help you in several ways.
+
+AI can still be useful when trust is low. It can help you sort the response.
+
+It can help you revise cautious wording.
+
+It can help you compare options or versions.
+
+And it can help you generate questions to check. But you decide what is reliable enough to use.
+
+When trust is low, use this habit.
+
+First, name the issue. Is it unsupported, outdated, too broad, too strong, or not true for you?
+
+Second, match the risk. Ask how much it matters if the response is wrong.
+
+Third, choose the next move: keep, revise, verify elsewhere, reject, or ask again.
+
+Finally, own the final use. If you rely on it, submit it, send it, or share it, you are responsible for that choice.
+
+Do not just check AI output and move on. Use the check to decide what to do next. Keep what is supported, revise what is partial, verify what matters, and reject what should not be used.

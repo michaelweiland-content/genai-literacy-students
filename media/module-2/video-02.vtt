@@ -1,0 +1,415 @@
+WEBVTT
+
+00:00:00.231 --> 00:00:03.281
+In the last video, we looked at what a
+better prompt can include.
+
+00:00:03.485 --> 00:00:05.848
+Now we will practice using those ideas.
+
+00:00:06.052 --> 00:00:09.156
+Prompt repair means taking a request that
+is too vague, too
+
+00:00:09.156 --> 00:00:11.665
+risky, or too hard to check, and making it
+clearer.
+
+00:00:11.869 --> 00:00:14.666
+The goal is not to write a perfect prompt
+every time.
+
+00:00:14.869 --> 00:00:17.127
+The goal is to notice what the task needs
+
+00:00:17.127 --> 00:00:19.977
+and give AI enough direction to help you
+responsibly.
+
+00:00:20.726 --> 00:00:22.638
+Prompt repair is normal.
+
+00:00:22.842 --> 00:00:26.449
+If the first response is not useful, that
+does not mean you failed.
+
+00:00:26.652 --> 00:00:29.287
+It often means the request needs more
+direction.
+
+00:00:29.490 --> 00:00:32.878
+You can revise the prompt, ask a follow-up
+question, change the
+
+00:00:32.878 --> 00:00:35.944
+format, add boundaries, or ask AI to
+explain its reasoning.
+
+00:00:36.148 --> 00:00:39.552
+Strong AI use often comes from improving
+the request after you
+
+00:00:39.552 --> 00:00:42.254
+see what the first response does and does
+not do.
+
+00:00:43.002 --> 00:00:45.307
+A useful repair question is: what does AI
+
+00:00:45.307 --> 00:00:47.096
+need to know to help with this task?
+
+00:00:47.843 --> 00:00:50.211
+Sometimes AI needs the task.
+
+00:00:50.956 --> 00:00:53.161
+Sometimes it needs the audience.
+
+00:00:53.906 --> 00:00:56.024
+Sometimes it needs background.
+
+00:00:56.770 --> 00:00:59.101
+Sometimes it needs boundaries, such as
+what not
+
+00:00:59.101 --> 00:01:01.543
+to include or what information not to
+share.
+
+00:01:02.290 --> 00:01:04.380
+Sometimes it needs a format.
+
+00:01:05.127 --> 00:01:07.859
+Sometimes it needs a way for you to check
+the result.
+
+00:01:08.062 --> 00:01:10.349
+You do not need every element every time.
+
+00:01:10.553 --> 00:01:13.207
+You need the elements that matter for the
+situation.
+
+00:01:13.955 --> 00:01:16.939
+Here is a weak professional communication
+prompt: write
+
+00:01:16.939 --> 00:01:18.948
+an email asking to change my schedule.
+
+00:01:19.151 --> 00:01:22.387
+The request has a purpose, but it does not
+include enough context.
+
+00:01:23.133 --> 00:01:24.208
+What schedule?
+
+00:01:24.951 --> 00:01:26.715
+What dates or times?
+
+00:01:27.461 --> 00:01:29.145
+Who is receiving the email?
+
+00:01:29.348 --> 00:01:31.304
+What tone is appropriate?
+
+00:01:32.052 --> 00:01:33.764
+What should the reader do next?
+
+00:01:33.967 --> 00:01:37.125
+Without those details, AI may produce
+something generic or
+
+00:01:37.125 --> 00:01:39.949
+may include details that do not fit the
+situation.
+
+00:01:40.698 --> 00:01:44.632
+A repaired version might say: draft a
+respectful email to my supervisor
+
+00:01:44.632 --> 00:01:47.855
+asking to change my Friday shift because
+of a class conflict.
+
+00:01:48.058 --> 00:01:51.536
+Keep it under 150 words, do not include
+private details,
+
+00:01:51.536 --> 00:01:53.984
+and end by asking what next step I should
+take.
+
+00:01:54.188 --> 00:01:57.064
+This prompt is stronger because it gives
+AI enough direction
+
+00:01:57.064 --> 00:02:00.283
+to draft something useful, while still
+protecting privacy and keeping
+
+00:02:00.283 --> 00:02:03.538
+the learner responsible for reviewing the
+message before sending it.
+
+00:02:04.287 --> 00:02:07.415
+Study prompts often need audience and
+success criteria.
+
+00:02:07.618 --> 00:02:10.408
+If you write, explain this topic, AI does
+not know
+
+00:02:10.408 --> 00:02:13.010
+what topic you mean or how much background
+you have.
+
+00:02:13.757 --> 00:02:16.216
+A better prompt might name the concept.
+
+00:02:16.962 --> 00:02:18.726
+It can set the learner level, so the
+
+00:02:18.726 --> 00:02:21.299
+explanation is not too simple or too
+advanced.
+
+00:02:22.046 --> 00:02:25.537
+It can ask for examples that make the idea
+easier to understand.
+
+00:02:26.284 --> 00:02:29.150
+And it can ask for a common mistake to
+avoid.
+
+00:02:29.353 --> 00:02:32.733
+That helps the response match your
+learning need instead of giving a
+
+00:02:32.733 --> 00:02:35.877
+broad explanation that may be too vague,
+too advanced, or too long.
+
+00:02:36.625 --> 00:02:39.591
+This study prompt is not complicated, but
+it is clearer.
+
+00:02:39.794 --> 00:02:42.425
+It names the concept and names the learner
+level.
+
+00:02:43.172 --> 00:02:45.146
+It asks for examples.
+
+00:02:45.891 --> 00:02:48.188
+It asks for a common mistake.
+
+00:02:48.934 --> 00:02:50.833
+And it sets a length limit.
+
+00:02:51.036 --> 00:02:54.651
+Those details make the response easier to
+use and easier to check.
+
+00:02:54.855 --> 00:02:57.107
+You can still ask a follow-up, but the
+first
+
+00:02:57.107 --> 00:02:59.248
+response is much more likely to be useful.
+
+00:02:59.997 --> 00:03:02.861
+Some prompt repairs are about safety and
+accuracy.
+
+00:03:03.065 --> 00:03:05.991
+A weak source-use prompt might say: give
+me five
+
+00:03:05.991 --> 00:03:08.220
+sources for my paper and format them in
+APA.
+
+00:03:08.423 --> 00:03:11.174
+The problem is that AI can invent sources,
+mix
+
+00:03:11.174 --> 00:03:14.289
+up source details, or describe real
+sources inaccurately.
+
+00:03:14.492 --> 00:03:16.685
+That does not mean AI cannot help.
+
+00:03:16.888 --> 00:03:20.077
+It means the prompt should keep source
+verification in the workflow.
+
+00:03:20.826 --> 00:03:23.298
+A safer source-use repair asks AI for
+support
+
+00:03:23.298 --> 00:03:26.204
+around the research process, not fake
+certainty.
+
+00:03:26.950 --> 00:03:29.105
+You might ask for search terms.
+
+00:03:29.851 --> 00:03:33.102
+You might ask for topic angles and
+questions to investigate.
+
+00:03:33.849 --> 00:03:37.180
+Or a checklist of what to verify in a
+library database.
+
+00:03:37.383 --> 00:03:40.372
+The important move is that you still
+verify the actual source
+
+00:03:40.372 --> 00:03:42.870
+before you cite it, submit it, or rely on
+it.
+
+00:03:43.618 --> 00:03:47.007
+Career preparation is another place where
+prompt repair matters.
+
+00:03:47.211 --> 00:03:50.221
+A weak prompt might say: tell me what to
+say in my interview.
+
+00:03:50.424 --> 00:03:52.852
+That can lead to generic answers or
+answers
+
+00:03:52.852 --> 00:03:55.114
+that do not reflect your real experience.
+
+00:03:55.863 --> 00:03:58.775
+This weak prompt asks AI to replace your
+judgment.
+
+00:03:58.979 --> 00:04:00.814
+You do not want AI to decide what your
+
+00:04:00.814 --> 00:04:03.162
+story should be or invent an answer for
+you.
+
+00:04:03.911 --> 00:04:06.635
+Instead, use AI to support practice.
+
+00:04:06.839 --> 00:04:09.851
+A better repair asks AI to act as a
+practice partner.
+
+00:04:10.054 --> 00:04:12.868
+You can ask for interview questions,
+feedback, and coaching
+
+00:04:12.868 --> 00:04:15.412
+without asking AI to invent your story for
+you.
+
+00:04:16.160 --> 00:04:19.224
+This repaired interview prompt gives AI a
+helpful role.
+
+00:04:19.971 --> 00:04:23.606
+It asks for one question at a time, which
+makes the practice manageable.
+
+00:04:24.353 --> 00:04:28.179
+It asks for feedback on clarity,
+specificity, and professionalism.
+
+00:04:28.927 --> 00:04:32.498
+And it includes an honesty constraint: do
+not invent experience for me.
+
+00:04:32.701 --> 00:04:35.333
+That boundary matters because the goal is
+to prepare you
+
+00:04:35.333 --> 00:04:38.662
+to communicate your real strengths, not
+memorize a fake answer.
+
+00:04:39.411 --> 00:04:43.005
+Repairing a prompt does not mean adding
+every detail you can think of.
+
+00:04:43.209 --> 00:04:46.035
+Too much information can make a prompt
+harder to use,
+
+00:04:46.035 --> 00:04:49.488
+especially if it includes private details
+or unrelated background.
+
+00:04:49.692 --> 00:04:52.851
+The better question is: what information
+matters for this task?
+
+00:04:53.054 --> 00:04:56.163
+A focused prompt gives AI enough direction
+without making
+
+00:04:56.163 --> 00:04:59.042
+the request confusing, risky, or
+impossible to check.
+
+00:04:59.791 --> 00:05:02.506
+Before you submit a prompt, pause and
+check it.
+
+00:05:02.709 --> 00:05:04.179
+Is the task clear?
+
+00:05:04.926 --> 00:05:06.903
+Is the context useful?
+
+00:05:07.648 --> 00:05:09.807
+Are the boundaries responsible?
+
+00:05:10.553 --> 00:05:12.091
+Can you check the result?
+
+00:05:12.295 --> 00:05:15.657
+These questions help you avoid common
+prompt problems, such as
+
+00:05:15.657 --> 00:05:18.329
+asking for a decision you should make
+yourself, sharing too
+
+00:05:18.329 --> 00:05:21.920
+much private information, or accepting
+output that cannot be verified.
+
+00:05:22.669 --> 00:05:25.282
+Next, you will apply this in the Prompt
+Repair Lab.
+
+00:05:25.486 --> 00:05:28.994
+You will see realistic situations, inspect
+weak prompts, and choose the
+
+00:05:28.994 --> 00:05:31.893
+repairs that make the prompt clearer,
+safer, and more useful.
+
+00:05:32.096 --> 00:05:35.631
+Remember, prompt repair is not about
+memorizing a perfect formula.
+
+00:05:35.834 --> 00:05:38.616
+It is about noticing what the task needs,
+improving
+
+00:05:38.616 --> 00:05:40.978
+the request, and staying responsible for
+the result.
+

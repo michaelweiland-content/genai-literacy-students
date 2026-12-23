@@ -1,0 +1,352 @@
+WEBVTT
+
+00:00:00.231 --> 00:00:02.813
+In the last video, we focused on asking
+for links
+
+00:00:02.813 --> 00:00:05.696
+and opening the sources before trusting an
+AI response.
+
+00:00:05.899 --> 00:00:08.066
+Now we will take the next step.
+
+00:00:08.270 --> 00:00:10.694
+A link by itself is not proof.
+
+00:00:10.897 --> 00:00:13.183
+The source has to support the claim.
+
+00:00:13.932 --> 00:00:16.701
+It is easy to stop once AI gives you a
+source.
+
+00:00:16.905 --> 00:00:20.021
+That feels more reliable than an answer
+with no source at all.
+
+00:00:20.225 --> 00:00:22.277
+But the stronger question is, does the
+
+00:00:22.277 --> 00:00:24.447
+source actually support the claim AI made?
+
+00:00:25.195 --> 00:00:27.451
+This matters because a source can be real
+
+00:00:27.451 --> 00:00:29.492
+and still not support the AI response.
+
+00:00:29.695 --> 00:00:33.231
+The link might be related to the topic,
+but not prove the specific point.
+
+00:00:33.435 --> 00:00:36.890
+Or the source might say something more
+limited than what AI claimed.
+
+00:00:37.638 --> 00:00:40.305
+When AI gives a source, check four things.
+
+00:00:41.052 --> 00:00:43.467
+First, check whether the source is real.
+
+00:00:43.670 --> 00:00:44.775
+Can you open it?
+
+00:00:44.978 --> 00:00:48.509
+Is it an actual page, document, article,
+policy, or posting?
+
+00:00:49.257 --> 00:00:51.679
+Second, check whether it is relevant.
+
+00:00:51.882 --> 00:00:54.016
+Is it about the same topic, situation,
+
+00:00:54.016 --> 00:00:56.779
+person, assignment, job, policy, or
+question?
+
+00:00:57.527 --> 00:01:00.421
+Third, check whether it is current enough
+for the task.
+
+00:01:00.625 --> 00:01:04.270
+Some information changes quickly,
+especially deadlines, policies,
+
+00:01:04.270 --> 00:01:06.913
+requirements, prices, tools, and job
+postings.
+
+00:01:07.661 --> 00:01:10.077
+Fourth, check whether it is supportive.
+
+00:01:10.280 --> 00:01:13.050
+Does the source actually say what AI says
+it says?
+
+00:01:13.798 --> 00:01:16.476
+The support check asks a simple question.
+
+00:01:16.680 --> 00:01:19.559
+Can I point to the part of the source that
+backs this up?
+
+00:01:19.762 --> 00:01:21.746
+If you cannot find that part, the claim
+may
+
+00:01:21.746 --> 00:01:24.843
+need to be revised, verified somewhere
+else, or rejected.
+
+00:01:25.592 --> 00:01:26.932
+Here is an example.
+
+00:01:27.135 --> 00:01:30.461
+Imagine you ask AI to help review an
+internship posting.
+
+00:01:30.664 --> 00:01:34.767
+AI says, this role requires advanced data
+visualization experience.
+
+00:01:34.970 --> 00:01:37.954
+That sounds specific, and it could affect
+whether you apply.
+
+00:01:38.703 --> 00:01:41.520
+Before trusting that claim, open the
+original posting.
+
+00:01:41.724 --> 00:01:44.143
+Do not rely only on AI's summary of it.
+
+00:01:44.346 --> 00:01:47.041
+Go to the source AI is using, or find the
+
+00:01:47.041 --> 00:01:49.863
+original posting yourself if AI did not
+provide one.
+
+00:01:50.612 --> 00:01:52.141
+Now compare the wording.
+
+00:01:52.344 --> 00:01:56.242
+AI said the role requires advanced data
+visualization experience.
+
+00:01:56.445 --> 00:01:57.942
+But the posting says preferred,
+
+00:01:57.942 --> 00:02:00.286
+familiarity with spreadsheets or
+dashboards.
+
+00:02:00.490 --> 00:02:02.448
+Those are not the same thing.
+
+00:02:03.196 --> 00:02:05.351
+In this example, the source is real.
+
+00:02:06.097 --> 00:02:09.669
+It is also relevant because it is the
+original internship posting.
+
+00:02:10.416 --> 00:02:13.758
+If the posting is still active, it is
+current enough for this decision.
+
+00:02:14.505 --> 00:02:16.535
+But the claim is overstated.
+
+00:02:16.739 --> 00:02:20.518
+The source does not say advanced data
+visualization is required.
+
+00:02:20.721 --> 00:02:23.910
+It says spreadsheet or dashboard
+familiarity is preferred.
+
+00:02:24.658 --> 00:02:26.927
+This can happen when AI turns cautious
+
+00:02:26.927 --> 00:02:29.264
+source language into stronger summary
+language.
+
+00:02:29.468 --> 00:02:33.393
+A source may say preferred, but the AI
+summary may sound like required.
+
+00:02:33.596 --> 00:02:36.120
+That is why checking the exact wording
+matters.
+
+00:02:36.869 --> 00:02:39.386
+This is where your trust level changes.
+
+00:02:39.590 --> 00:02:42.292
+At first, the response sounded specific.
+
+00:02:42.495 --> 00:02:44.363
+After checking the source, the claim is
+
+00:02:44.363 --> 00:02:46.838
+only partly supported, and it is
+overstated.
+
+00:02:47.041 --> 00:02:49.331
+That does not mean AI was useless.
+
+00:02:49.534 --> 00:02:51.780
+It means the output needs your judgment.
+
+00:02:52.529 --> 00:02:54.026
+A better claim would be: The
+
+00:02:54.026 --> 00:02:56.736
+posting prefers spreadsheet or dashboard
+familiarity.
+
+00:02:56.939 --> 00:03:00.680
+Advanced visualization may help, but it is
+not listed as required.
+
+00:03:00.883 --> 00:03:04.313
+That version is more accurate, more
+useful, and easier to defend.
+
+00:03:05.061 --> 00:03:07.996
+A source supports a claim when it matches
+several things.
+
+00:03:08.742 --> 00:03:12.176
+The source should match the same topic,
+not just a nearby idea.
+
+00:03:12.923 --> 00:03:15.392
+It should match the same situation.
+
+00:03:15.595 --> 00:03:17.622
+A general article may not support a
+
+00:03:17.622 --> 00:03:20.515
+specific school, workplace, course, or
+policy decision.
+
+00:03:21.264 --> 00:03:23.498
+It should match the same strength.
+
+00:03:23.701 --> 00:03:25.871
+Required is stronger than preferred.
+
+00:03:26.074 --> 00:03:28.520
+Proven is stronger than suggested.
+
+00:03:28.723 --> 00:03:30.836
+Always is stronger than sometimes.
+
+00:03:31.584 --> 00:03:34.112
+And it should match the same time frame.
+
+00:03:34.315 --> 00:03:37.359
+Outdated information may not support a
+current decision.
+
+00:03:38.107 --> 00:03:40.066
+One common issue is that AI may make
+
+00:03:40.066 --> 00:03:42.479
+a claim sound stronger than the source
+allows.
+
+00:03:42.683 --> 00:03:46.076
+Watch for words like preferred becoming
+required, may becoming
+
+00:03:46.076 --> 00:03:48.729
+will, some becoming all, or suggests
+becoming proves.
+
+00:03:49.477 --> 00:03:52.399
+After checking support, decide what to do
+next.
+
+00:03:53.145 --> 00:03:55.858
+Keep the claim if the source clearly
+supports it.
+
+00:03:56.604 --> 00:03:59.029
+Revise the claim if the source partly
+supports it,
+
+00:03:59.029 --> 00:04:00.978
+but the wording needs to be more careful.
+
+00:04:01.725 --> 00:04:05.343
+Verify elsewhere or reject the claim if
+the source does not support
+
+00:04:05.343 --> 00:04:08.907
+it, cannot be opened, is outdated, or does
+not match the situation.
+
+00:04:09.656 --> 00:04:12.497
+You can also ask AI to help with the
+comparison.
+
+00:04:12.701 --> 00:04:15.449
+Try asking: Compare your claim to the
+source.
+
+00:04:15.653 --> 00:04:18.568
+Quote or summarize the exact part that
+supports it.
+
+00:04:18.771 --> 00:04:22.147
+If the source only partly supports the
+claim, revise the claim.
+
+00:04:22.350 --> 00:04:24.737
+Then still check the source yourself.
+
+00:04:25.485 --> 00:04:26.703
+Use this habit.
+
+00:04:27.446 --> 00:04:29.698
+First, name the claim AI is making.
+
+00:04:30.443 --> 00:04:32.368
+Second, open the source.
+
+00:04:33.113 --> 00:04:34.980
+Third, match the wording.
+
+00:04:35.183 --> 00:04:36.887
+Look for whether the source says the same
+
+00:04:36.887 --> 00:04:38.734
+thing with the same level of strength.
+
+00:04:39.481 --> 00:04:41.712
+Finally, decide the trust level.
+
+00:04:41.915 --> 00:04:44.608
+Keep, revise, verify elsewhere, or reject.
+
+00:04:45.355 --> 00:04:47.128
+Trust does not come from a confident
+
+00:04:47.128 --> 00:04:49.020
+answer or a link that looks official.
+
+00:04:49.223 --> 00:04:51.207
+Trust comes from evidence.
+
+00:04:51.410 --> 00:04:54.270
+And the evidence has to match the claim
+you plan to use.
+

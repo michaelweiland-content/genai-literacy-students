@@ -1,0 +1,77 @@
+Welcome to Module 3 of GenAI Literacy. In Module 1, we focused on responsible AI use. In Module 2, we practiced making prompts clearer. Now we will look at one of the most useful ways to work with AI: using it as a thought partner. That means AI can help you clarify ideas, explore options, compare tradeoffs, and check your thinking. But it does not make the final decision for you. You remain responsible for what you choose, what you submit, what you send, and what you act on.
+
+A thought partner helps you think. It does not replace your thinking. When you use AI this way, you are not asking it to simply give you the answer. You are asking it to help you get clearer. You might ask AI to organize messy ideas, suggest questions you have not considered, compare possible paths, or point out assumptions in your plan. The value is not that AI decides for you. The value is that it can help you see your own thinking more clearly.
+
+There is a big difference between asking AI, "What should I do?" and asking AI, "Help me think through my options." The first request can push the tool into making a decision before you have clarified your own priorities. The second request keeps the tool in a support role. It asks AI to help you explore the decision, not own the decision.
+
+A useful thought-partner workflow can follow five moves.
+
+First, clarify the goal.
+
+Then explore possible options.
+
+Next, compare tradeoffs.
+
+After that, check for gaps, assumptions, or risks.
+
+Finally, decide the human next step. The order can change, but the pattern matters: AI supports the thinking process, and the learner owns the action.
+
+The first move is clarify. Sometimes you do not need AI to solve the task yet. You need help naming the task. For example, if you are starting a project, you might ask AI to help you turn a vague goal
+
+into a clearer goal. You can say, "Ask me five questions that would help me narrow this topic." That kind of prompt helps you discover what you already know, what you still need, and what direction might make sense.
+
+A clarifying prompt might say: ask me five questions that would help me narrow this idea before I start. Then summarize the goal in one sentence. Notice what this does. AI is not writing the project for you. It is helping you pause, think, and state the goal more clearly before you move forward.
+
+The second move is explore. AI can be useful when you are stuck because it can generate possibilities quickly. You might ask for different topic angles, different ways to approach a problem, different communication strategies, or different steps in a plan. The important boundary is that options are not decisions. They are material for you to review.
+
+An exploring prompt might say: give me five possible approaches. For each one, include when it might work well and when it might not. That last sentence matters. It keeps the response from becoming just a list. It asks AI to start showing the conditions and tradeoffs behind each option.
+
+The third move is compare. Once you have options, you need a way to think about them. AI can help organize a comparison by factors such as
+
+time,
+
+effort,
+
+risk,
+
+usefulness,
+
+or fit with your goals. This does not mean the option with the most positives automatically wins. It means you now have a clearer structure for your own judgment.
+
+A comparison prompt might say: compare these options by time, effort, risk, and fit with my goal. Do not choose for me. That last sentence is a useful boundary. It tells AI to support the decision process without taking over the decision.
+
+The fourth move is check. AI can help you look for gaps in a plan or idea. You might ask what information is missing, what assumptions you are making, what could go wrong, or what you should verify before acting. This is especially useful because people often get attached to their first idea. A thought partner can help you slow down and look again.
+
+This kind of prompt can be simple.
+
+You might ask: what assumptions am I making?
+
+What information should I verify before I decide?
+
+What is one risk I may be overlooking? These questions help keep AI in a useful role. It is not declaring the answer. It is helping you inspect your thinking.
+
+The fifth move is decide the human next step. AI can suggest possible next steps. It can help you prepare questions, organize a plan, or identify what to check. But you choose what to do. That is true for school, work, communication, career decisions, and everyday problem solving. AI can support your thinking, but you still own the decision.
+
+Let us look at a realistic example. A learner has two internship options and is not sure which one fits better. A weak prompt would be, "Which internship should I choose?" That asks AI to decide too early. A stronger approach uses AI to help the learner think through the choice.
+
+A better prompt might say: help me compare two internship options. Ask me questions first. Then help me compare learning, schedule, pay, commute, support, and career fit. Do not choose for me. This prompt turns AI into a thinking support. It asks for clarification, comparison, and structure while keeping the final choice with the learner.
+
+Even when AI is helpful, the learner still owns the priorities, the accuracy, the ethics, and the final action.
+
+Your priorities matter because AI does not know what is most important to you unless you say it.
+
+Accuracy matters because AI can be incomplete or wrong.
+
+Ethics matter because the responsible choice depends on the situation, rules, privacy, and honesty.
+
+And final action matters because you are the person who lives with the outcome.
+
+So, think of AI as a question generator, an idea organizer, a comparison helper, or a gap checker. Those are powerful uses. But AI is not the authority over your decision. It may not know your values, your class rules, your workplace expectations, your privacy needs, or the full context. Use the support, but keep your judgment active.
+
+A simple habit is Ask, Check, Own. Ask: what can AI help me see?
+
+Check: what do I need to verify?
+
+Own: what decision or action is still mine? This habit keeps AI useful without letting it become the decision-maker.
+
+AI can be useful when you are stuck, uncertain, or trying to think through a messy problem. It can help you ask better questions, generate options, compare tradeoffs, and notice gaps. But the most responsible use keeps your judgment in the loop. Use AI to think more clearly, then decide what makes sense for your situation.

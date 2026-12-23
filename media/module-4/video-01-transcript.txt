@@ -1,0 +1,103 @@
+Imagine getting a message from your supervisor just as you're heading into class. There's a problem with next week's schedule. You want help writing a calm reply. Should you paste the message into an AI tool? Welcome to Module 4. Let's work through that decision together.
+
+You can get help with the tone of a reply while keeping the conversation private. Responsible use starts with choosing which part of the task to share.
+
+Before you open the tool, ask yourself, is this a good use of AI for this situation? The answer depends on the task, the information involved, and what others expect of you.
+
+Here's a habit you can use at school, at work, or at home.
+
+Pause to decide what help you want.
+
+Protect information that should stay private.
+
+Check the response before you rely on it.
+
+And own the decision about what happens next.
+
+Start with the pause. What are you asking AI to do? There's a big difference between suggesting a polite opening and deciding which shift you can work.
+
+Try three questions to narrow down the request.
+
+What kind of help do I need? Maybe you've already decided what to say, and you want help finding the words.
+
+What should I do myself? Only you know when you're available and what you can commit to.
+
+What would be inappropriate to delegate? For example, don't let a tool invent an excuse or make a promise on your behalf.
+
+Now protect the information involved. You can describe the writing problem without sharing the original message.
+
+Before you paste anything, look for details that belong to you or someone else.
+
+Start with names, phone numbers, and email addresses.
+
+Check for student or employee records, like grades or performance reviews.
+
+Leave out personal details about health or finances.
+
+Keep passwords and account details out of the prompt.
+
+Remember private conversations and unpublished work, too. A classmate's draft is still their work, even if they shared it with you for feedback.
+
+Try describing the situation in general terms. If a detail won't change the kind of help you need, leave it out.
+
+Instead of pasting the email from your supervisor, try this. Help me write a polite reply to a supervisor about a schedule conflict. Do not include personal details. You can fill in the times yourself.
+
+Next, check what comes back. A confident sentence can still be wrong.
+
+Read the response with four things in mind.
+
+First, accuracy. Did the draft invent a date or change a time?
+
+Second, context. Does it make sense given what your supervisor asked?
+
+Third, fairness. Does the message assume another coworker can cover for you without asking them?
+
+And fourth, fit. Does the tone match the relationship and the purpose of the message?
+
+Suppose the draft says you're available Friday afternoon. Check your calendar. Even a small detail can turn into a commitment once you hit send.
+
+Look at who might be missing from the picture. If a suggestion puts the entire burden on a teammate, consider what you know about their situation and what you need to ask.
+
+Read the message aloud. Would you actually say it that way? If the reply sounds demanding, try making a request and inviting a response.
+
+Your situation also comes with expectations. A tool that's fine for a personal message might be off limits for a class assignment or a workplace task.
+
+Look for guidance in your assignment instructions or workplace policies.
+
+Check which uses are allowed. Brainstorming and drafting may have different rules.
+
+Find out whether you're expected to describe how you used AI.
+
+Identify what you're expected to create or demonstrate on your own.
+
+Check which information must stay within an approved system. Ask before sharing if you're unsure.
+
+Disclosure means being clear about the tool's role. For example, I wrote the message and used AI to suggest a more courteous opening.
+
+Finally, own what you use. Once you send that reply, your supervisor will count on what you said.
+
+Before you take action, ask yourself four questions.
+
+Can I explain the message in my own words?
+
+Can I verify the important details?
+
+Does it fit this particular situation?
+
+And would I be comfortable putting my name on it? If you hesitate, take another look at the part that gave you pause.
+
+This takes practice. You might catch a problem while reviewing a response and go back to change the original request.
+
+Remember the sequence. Pause, protect, check, and own.
+
+Here's how that habit transfers to other tasks.
+
+If you ask for a draft, revise it so the facts and voice are yours.
+
+If you ask for ideas, choose the ones that fit your actual constraints.
+
+If you ask for feedback, decide which suggestions improve your work.
+
+If you ask for a summary, go back to the original to verify the details that matter.
+
+You can use AI with confidence when you know what to share, what to check, and what to decide yourself. In the next lesson, we'll look more closely at how to check an AI response.

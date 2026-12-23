@@ -1,0 +1,71 @@
+In the last video, we focused on asking for links and opening the sources before trusting an AI response. Now we will take the next step. A link by itself is not proof. The source has to support the claim.
+
+It is easy to stop once AI gives you a source. That feels more reliable than an answer with no source at all. But the stronger question is, does the source actually support the claim AI made?
+
+This matters because a source can be real and still not support the AI response. The link might be related to the topic, but not prove the specific point. Or the source might say something more limited than what AI claimed.
+
+When AI gives a source, check four things.
+
+First, check whether the source is real. Can you open it? Is it an actual page, document, article, policy, or posting?
+
+Second, check whether it is relevant. Is it about the same topic, situation, person, assignment, job, policy, or question?
+
+Third, check whether it is current enough for the task. Some information changes quickly, especially deadlines, policies, requirements, prices, tools, and job postings.
+
+Fourth, check whether it is supportive. Does the source actually say what AI says it says?
+
+The support check asks a simple question. Can I point to the part of the source that backs this up? If you cannot find that part, the claim may need to be revised, verified somewhere else, or rejected.
+
+Here is an example. Imagine you ask AI to help review an internship posting. AI says, this role requires advanced data visualization experience. That sounds specific, and it could affect whether you apply.
+
+Before trusting that claim, open the original posting. Do not rely only on AI's summary of it. Go to the source AI is using, or find the original posting yourself if AI did not provide one.
+
+Now compare the wording. AI said the role requires advanced data visualization experience. But the posting says preferred, familiarity with spreadsheets or dashboards. Those are not the same thing.
+
+In this example, the source is real.
+
+It is also relevant because it is the original internship posting.
+
+If the posting is still active, it is current enough for this decision.
+
+But the claim is overstated. The source does not say advanced data visualization is required. It says spreadsheet or dashboard familiarity is preferred.
+
+This can happen when AI turns cautious source language into stronger summary language. A source may say preferred, but the AI summary may sound like required. That is why checking the exact wording matters.
+
+This is where your trust level changes. At first, the response sounded specific. After checking the source, the claim is only partly supported, and it is overstated. That does not mean AI was useless. It means the output needs your judgment.
+
+A better claim would be: The posting prefers spreadsheet or dashboard familiarity. Advanced visualization may help, but it is not listed as required. That version is more accurate, more useful, and easier to defend.
+
+A source supports a claim when it matches several things.
+
+The source should match the same topic, not just a nearby idea.
+
+It should match the same situation. A general article may not support a specific school, workplace, course, or policy decision.
+
+It should match the same strength. Required is stronger than preferred. Proven is stronger than suggested. Always is stronger than sometimes.
+
+And it should match the same time frame. Outdated information may not support a current decision.
+
+One common issue is that AI may make a claim sound stronger than the source allows. Watch for words like preferred becoming required, may becoming will, some becoming all, or suggests becoming proves.
+
+After checking support, decide what to do next.
+
+Keep the claim if the source clearly supports it.
+
+Revise the claim if the source partly supports it, but the wording needs to be more careful.
+
+Verify elsewhere or reject the claim if the source does not support it, cannot be opened, is outdated, or does not match the situation.
+
+You can also ask AI to help with the comparison. Try asking: Compare your claim to the source. Quote or summarize the exact part that supports it. If the source only partly supports the claim, revise the claim. Then still check the source yourself.
+
+Use this habit.
+
+First, name the claim AI is making.
+
+Second, open the source.
+
+Third, match the wording. Look for whether the source says the same thing with the same level of strength.
+
+Finally, decide the trust level. Keep, revise, verify elsewhere, or reject.
+
+Trust does not come from a confident answer or a link that looks official. Trust comes from evidence. And the evidence has to match the claim you plan to use.

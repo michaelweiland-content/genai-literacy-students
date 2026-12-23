@@ -1,0 +1,25 @@
+Welcome to GenAI Literacy. Imagine your class has a biology quiz tomorrow. A friend suggests asking AI for practice questions. Would that help you learn, and would your teacher allow it?
+
+You can finish this entire course without an AI account. Follow the examples on paper if you like. If you use a tool, choose one your school approves, and check that your teacher allows it for this task. Follow the age rules and get any required permission first.
+
+AI stands for artificial intelligence. Generative AI can make something new in response to a request. It might explain a tricky idea, draft a message, or suggest a different way to say something.
+
+How does a text generator do that? Think about the words, the bus stopped at the. What might come next? Pause and think of two possible endings.
+
+You might have said corner, or school. A text generator uses patterns it learned from examples to predict what could come next, one small piece at a time. Both endings sound reasonable. Neither tells you where a real bus stopped. That's how an answer can sound right and still be wrong.
+
+Your request is called a prompt. Give the tool a task and enough background to make its answer useful. That background is called context. You can say you're studying biology without naming your school or anyone in your class.
+
+Let's say your teacher allows AI for review. You're studying osmosis, which has to do with how water moves across a membrane. You could ask for a simple explanation and two examples.
+
+Compare the explanation with your textbook. Close the answer and write a study note in your own words. Now try explaining it to a friend. Which part would you still need to look up?
+
+A citation tells you where information came from. AI can invent a convincing article title, even an author's name. Search for the article through your school library. If you find it, read the part that supports the answer. If you can't confirm it, leave it out.
+
+What might the tool miss? It may have no idea what your teacher expects. It can't decide what you're allowed to share. Leave out private messages, names, photos, and details about where you or your friends will be.
+
+Imagine the answer says your quiz is on Friday. Pause here. Where would you check that date before changing your study plan?
+
+Check your teacher's announcement or ask in class. That gives you better evidence than another guess from the same tool. Ask yourself whether the rules allow this help, whether you can explain your part honestly, and whether the answer holds up.
+
+You get to decide what to use. If you watched this on the course homepage, you've finished the first lesson. In Module One, continue with the lesson on responsible AI use.

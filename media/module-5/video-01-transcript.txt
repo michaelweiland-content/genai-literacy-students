@@ -1,0 +1,103 @@
+AI can sound confident, polished, and specific. That does not automatically make it trustworthy. In this module, we will focus on how to decide what level of trust an AI response deserves.
+
+In Module 4, the focus was responsible use: protecting information, checking output, being transparent, and owning the final work. Module 5 goes deeper into trust. The question is not only whether you reviewed the response. The question is what level of trust is justified.
+
+Trust is not just a feeling that a response sounds right. Trust is a decision based on evidence. Before you rely on AI output, you need to know what supports it.
+
+AI output can sit on a trust ladder.
+
+At the lowest level, AI output may simply be an idea.
+
+It may be a lead: something worth investigating, but not something to rely on yet.
+
+It may become a supported claim when you can connect it to a reliable source.
+
+It may become a verified fact after you confirm it with a dependable source.
+
+And only sometimes is it decision-ready. That means the evidence is strong enough for the situation and the risk involved.
+
+Not every AI response needs the same level of trust. A brainstormed list of study strategies is different from a scholarship deadline, a medical claim, a workplace policy, or a source you plan to cite.
+
+Low-trust use can still be useful.
+
+Brainstorming. You can use AI to brainstorm ideas without treating the output as verified truth.
+
+Drafting. You can use AI to draft wording without treating the output as verified truth.
+
+Organizing. You can use AI to organize information without treating the output as verified truth.
+
+Question generation. You can use AI to generate questions without treating the output as verified truth.
+
+Higher-trust use needs evidence when output affects important parts of your work or life.
+
+You need stronger evidence when AI output affects grades.
+
+You need stronger evidence when it affects jobs or professional communication.
+
+You need stronger evidence when it affects money, health, or safety.
+
+And you need stronger evidence when other people may be affected by what you use, send, or decide.
+
+Instead of asking whether the response sounds right, ask what evidence would make it trustworthy. One practical move is to ask AI for linked sources. Then use those links as a starting point, not as proof.
+
+Trustworthy information usually has a source trail. Ask AI for linked sources, then open the links yourself. Check that the source is real, current, credible, and actually supports what the AI said.
+
+If there is no usable link or source trail, lower your level of trust. The response might still be useful as a lead or starting point, but it should not be treated as a verified fact.
+
+Watch for trust traps.
+
+One trust trap is a very specific detail with no source.
+
+Another is a citation or link that looks real, but has not been opened or checked.
+
+Another is outdated information, especially for policies, dates, deadlines, tools, prices, or requirements.
+
+Another is overconfident wording that does not show uncertainty or limits.
+
+And another is advice that does not know the full situation. These traps do not mean AI is useless. They mean trust has to be earned.
+
+Imagine AI says the scholarship deadline is June fifteenth. That statement may be right, but it should not be trusted just because it is specific. A date is exactly the kind of claim where you should ask for a link, open the source, and verify the current deadline yourself.
+
+To trust the deadline, build the source trail.
+
+First, ask AI for a linked source.
+
+Then open the official scholarship page yourself.
+
+Confirm that the deadline is for the current year.
+
+Check the application instructions, and if anything is unclear, use the contact or office listed by the official source.
+
+Polished wording is style. Evidence is support. When the stakes matter, trust the support, not the style. A response can be well written and still unsupported.
+
+Stronger sources include several types of evidence.
+
+Official pages are often stronger sources for rules, dates, requirements, and services.
+
+Original documents are stronger than summaries when exact wording matters.
+
+Credible experts may be important when the topic is specialized or consequential.
+
+And when one source is not enough, compare multiple reliable sources before trusting the claim.
+
+After reviewing the evidence, decide what trust level is justified.
+
+You might use the output only as an idea.
+
+You might use it after revising the wording or correcting missing details.
+
+You might use it only after verification.
+
+Or you might decide not to use it at all. That decision is part of AI literacy.
+
+The Module 5 habit gives you a simple process.
+
+First, name the claim.
+
+Then ask for linked sources and open them yourself.
+
+Match your level of trust to the level of risk.
+
+Then choose the next action: use it as an idea, revise it, verify it, or reject it.
+
+AI can help you move faster. Evidence helps you know what to trust. As you work through this module, remember: confident output is not the goal. Justified trust is the goal.
